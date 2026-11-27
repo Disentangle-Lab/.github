@@ -29,11 +29,12 @@ Rather than relying on uncalibrated corpus aggregations, the five repositories b
 
 ## Low-Resource & Andean Languages
 
-Computational morphology and tokenization benchmarks for agglutinative indigenous languages of the Andes, demonstrating why frequency-based metrics like fertility fail without linguistically grounded morpheme-boundary evaluation:
+From input tokenization to inference-time KV-cache compression, we evaluate where standard NLP and LLM pipelines break on agglutinative and low-resource languages such as Quechua:
 
 | Repository | Language / Focus | Key Highlight / Artifact |
 |---|---|---|
 | [**QuechuaTok**](https://github.com/Disentangle-Lab/QuechuaTok) | Southern Quechua morphological tokenization benchmark (BPE, Unigram LM, WordPiece vs. rule-based **PRPE**) | `PRPE MorphAcc: 83.33%`, pip-installable zero-training segmenter (`pip install "git+https://github.com/Disentangle-Lab/QuechuaTok.git"`) · [arXiv:2606.23943](https://arxiv.org/abs/2606.23943) |
+| [**kv-cache-low-resources**](https://github.com/Disentangle-Lab/kv-cache-low-resources) | Cross-lingual calibration bias in low-rank KV-cache compression (`en`, `es`, `fi`, Ayacucho Quechua `qu`) on Qwen3-1.7B | Values (`V`) carry severe cross-lingual penalties (`+75.1%` PPL on Quechua FLORES-200) while Keys (`K`) are nearly language-agnostic once the position-0 attention sink is explicitly protected |
 
 ---
 
