@@ -1,34 +1,44 @@
 # Disentangle Lab
 
-**Computational research in structural graphs, low-resource languages, and ancient recording systems.**  
+[![arXiv:2607.00185](https://img.shields.io/badge/arXiv-2607.00185-b31b1b.svg)](https://arxiv.org/abs/2607.00185)
+[![Interactive Explorer](https://img.shields.io/badge/Khipu%20Explorer-Live%20GitHub%20Pages-0F766E.svg)](https://disentangle-lab.github.io/khipu-structural-graphs/)
+[![Data: OKR v2.1.0](https://img.shields.io/badge/Data-OKR%20v2.1.0-1D4ED8.svg)](https://doi.org/10.5281/zenodo.18025748)
+[![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](https://github.com/Disentangle-Lab)
+
+**Computational research in structural graphs, statistical grammar, low-resource languages, and ancient recording systems.**  
 *Founded and led by **Maria Contreras**.*
 
 ---
 
-## Research Focus
+## The Andean Khipu Research Program
 
-At **Disentangle Lab**, we build reproducible computational methods to disentangle structure, coding conventions, and statistical regularities from historical, linguistic, and complex networked records:
+Our flagship research program investigates Inka and colonial-era knotted-cord records (**khipus**) at full corpus scale across the [Open Khipu Repository (OKR v2.1.0)](https://doi.org/10.5281/zenodo.18025748), the [Khipu Field Guide (KFG)](https://github.com/khipufieldguide/data-science-khipu-article), and colonial transcription corpora (*Textos Andinos* & Santa Valley 1670).
 
-- **Ancient Recording Systems & Cultural Graphs:** Graph-theoretic modeling, relational schema audits, information theory, and statistical hypothesis testing on Andean khipus and non-alphabetic recording corpora.
-- **Low-Resource & Latin American Languages:** Representation, alignment, and reproducible tooling for underrepresented linguistic systems.
-- **Methodological Rigor in Open Science:** Explicit within-specimen null models, physical preservation & cataloger-bias controls, automated invariant testing, and fully reproducible data pipelines.
+Rather than relying on uncalibrated corpus aggregations, the five repositories below form a progressive, self-auditing pipeline — moving from machine learning and confound audits to cross-repository concordance, within-khipu statistical grammar, typed graph modeling, and pre-registered colonial schema alignment:
 
----
-
-## Featured Repository
-
-| Repository | Focus | Highlights |
-|---|---|---|
-| [**khipu-structural-graphs**](https://github.com/Disentangle-Lab/khipu-structural-graphs) | Andean Khipus (Open Khipu Repository, `N = 619`) | Typed `NetworkX` graph modeling, relational integrity audit, chromatic grammars, decimal top-cord summation (`p = 0.001`), preservation controls, within-khipu FE-Logit/FE-OLS models, 7 publication figures & CI |
+| Stage | Repository | Core Focus | Key Highlight / Artifact |
+|---|---|---|---|
+| **1. Corpus ML & Confound Audit** | [**Khipu-ML**](https://github.com/Disentangle-Lab/Khipu-ML) | Corpus-wide clustering, provenance classification & moiety replication (`619` khipus, `27` features) | Late Horizon imperial style (`F1 = 0.86`), Santa Valley moiety replication & museum/cataloger confound audit · [arXiv:2607.00185](https://arxiv.org/abs/2607.00185) |
+| **2. Cross-Repository Concordance** | [**khipu-okr-kfg-concordance**](https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance) | 1-to-1 physical matching & cord-level schema audit between OKR v2.1.0 and KFG (`n = 611`) | `100%` twist/attachment agreement (`33,752` aligned pendants), `93.7%` clean decimal concordance & detection of `2,313` silently dropped subsidiaries in KFG summaries |
+| **3. Within-Khipu Grammar** | [**khipu-intra-grammar**](https://github.com/Disentangle-Lab/khipu-intra-grammar) | Paired within-specimen permutation & circular-shift nulls (`n = 512` khipus, BH-FDR `q < 0.05`) | Tabular positional homology in color (`44.5%`, `p = 4.9×10⁻³³`) and numeric values (`40.8%`, `p = 2.9×10⁻³⁵`) + null-calibrated sum detection |
+| **4. Structural Graphs & Explorer** | [**khipu-structural-graphs**](https://github.com/Disentangle-Lab/khipu-structural-graphs) | Typed `NetworkX` graphs, chromatic grammars, exact top-cord sums, preservation controls & within-khipu FE models | `35.2%` exact top-cord cluster sums (`>5×` null, `p = 0.001`), forensic audit of `28` physical vs. `13` DB-artifact inter-khipu links, `7` figures, CI & [**Live Explorer**](https://disentangle-lab.github.io/khipu-structural-graphs/) |
+| **5. Pre-Registered Alignment** | [**khipu-semantic-alignment**](https://github.com/Disentangle-Lab/khipu-semantic-alignment) | SHA-256 pre-registered archive invariance, 3D tabular taxonomy (color, magnitude & subsidiaries) & colonial alignment | Locked `PREREGISTRATION.md` (`SHA-256`), archive-size controlled invariance, outlier audit & transparent null reporting on *Textos Andinos* / Santa Valley 1670 |
 
 ---
 
-## Open Science Principles
+## Interactive Tooling
 
-- All code is released under permissive open licenses (**MIT**).
-- Every published table and figure is reproducible from public primary datasets via automated CI checks.
-- Data-quality audits and negative/null results (including survivorship and cataloger-bias controls) are reported transparently alongside positive findings.
+- **🧶 [Khipu Structural Graph Explorer](https://disentangle-lab.github.io/khipu-structural-graphs/):** Browser-based viewer for all **619 khipus** and **54,403 cords** in OKR v2.1.0 — featuring true Ascher ISCC-NBS textile RGB colors, Anatomical Khipu & Tree Graph views, exact top-cord summation badges, preservation overlays, cord-level knot inspection, and one-click navigation across the 13 confirmed physically linked khipu assemblies.
 
 ---
 
-*Maintained by [Maria Contreras](https://github.com/mcontrerasmalpar-pixel) · Disentangle Lab*
+## Methodological & Open-Science Principles
+
+- **Within-specimen paired controls:** Every specimen acts as its own control via within-khipu permutations, circular shifts, and fixed-effects models with khipu-clustered standard errors.
+- **Forensic data hygiene:** Relational integrity, orphan foreign keys, physical cord breakage (`TERMINATION`), and cataloger coverage (`CREATED_BY`) are audited and reported explicitly before hypothesis testing.
+- **Pre-registration & transparent nulls:** Null results (such as survivorship-bias reversals, fixed binary `R/V ↔ S/Z` non-universality, and pre-registered colonial alignment tests) are published with the same rigor as positive findings.
+- **Full reproducibility:** Open code (**MIT**), automated CI checks, and public primary datasets ([OKR v2.1.0](https://doi.org/10.5281/zenodo.18025748), KFG, and *Textos Andinos*).
+
+---
+
+*Maintained by [Maria Contreras](https://github.com/mcontrerasmalpar-pixel) · **Disentangle Lab***
