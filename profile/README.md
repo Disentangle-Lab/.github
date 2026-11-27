@@ -1,6 +1,7 @@
 # Disentangle Lab
 
-[![arXiv:2607.00185](https://img.shields.io/badge/arXiv-2607.00185-b31b1b.svg)](https://arxiv.org/abs/2607.00185)
+[![arXiv:2607.00185](https://img.shields.io/badge/arXiv-2607.00185%20(Khipu)-b31b1b.svg)](https://arxiv.org/abs/2607.00185)
+[![arXiv:2606.23943](https://img.shields.io/badge/arXiv-2606.23943%20(QuechuaTok)-b31b1b.svg)](https://arxiv.org/abs/2606.23943)
 [![Interactive Explorer](https://img.shields.io/badge/Khipu%20Explorer-Live%20GitHub%20Pages-0F766E.svg)](https://disentangle-lab.github.io/khipu-structural-graphs/)
 [![Data: OKR v2.1.0](https://img.shields.io/badge/Data-OKR%20v2.1.0-1D4ED8.svg)](https://doi.org/10.5281/zenodo.18025748)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](https://github.com/Disentangle-Lab)
@@ -23,6 +24,16 @@ Rather than relying on uncalibrated corpus aggregations, the five repositories b
 | **3. Within-Khipu Grammar** | [**khipu-intra-grammar**](https://github.com/Disentangle-Lab/khipu-intra-grammar) | Paired within-specimen permutation & circular-shift nulls (`n = 512` khipus, BH-FDR `q < 0.05`) | Tabular positional homology in color (`44.5%`, `p = 4.9×10⁻³³`) and numeric values (`40.8%`, `p = 2.9×10⁻³⁵`) + null-calibrated sum detection |
 | **4. Structural Graphs & Explorer** | [**khipu-structural-graphs**](https://github.com/Disentangle-Lab/khipu-structural-graphs) | Typed `NetworkX` graphs, chromatic grammars, exact top-cord sums, preservation controls & within-khipu FE models | `35.2%` exact top-cord cluster sums (`>5×` null, `p = 0.001`), forensic audit of `28` physical vs. `13` DB-artifact inter-khipu links, `7` figures, CI & [**Live Explorer**](https://disentangle-lab.github.io/khipu-structural-graphs/) |
 | **5. Pre-Registered Alignment** | [**khipu-semantic-alignment**](https://github.com/Disentangle-Lab/khipu-semantic-alignment) | SHA-256 pre-registered archive invariance, 3D tabular taxonomy (color, magnitude & subsidiaries) & colonial alignment | Locked `PREREGISTRATION.md` (`SHA-256`), archive-size controlled invariance, outlier audit & transparent null reporting on *Textos Andinos* / Santa Valley 1670 |
+
+---
+
+## Low-Resource & Andean Languages
+
+Computational morphology and tokenization benchmarks for agglutinative indigenous languages of the Andes, demonstrating why frequency-based metrics like fertility fail without linguistically grounded morpheme-boundary evaluation:
+
+| Repository | Language / Focus | Key Highlight / Artifact |
+|---|---|---|
+| [**QuechuaTok**](https://github.com/Disentangle-Lab/QuechuaTok) | Southern Quechua morphological tokenization benchmark (BPE, Unigram LM, WordPiece vs. rule-based **PRPE**) | `PRPE MorphAcc: 83.33%`, pip-installable zero-training segmenter (`pip install "git+https://github.com/Disentangle-Lab/QuechuaTok.git"`) · [arXiv:2606.23943](https://arxiv.org/abs/2606.23943) |
 
 ---
 
