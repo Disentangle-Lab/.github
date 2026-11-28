@@ -27,13 +27,14 @@ Rather than relying on uncalibrated corpus aggregations, the five repositories b
 
 ---
 
-## Low-Resource & Andean Languages
+## Low-Resource, Ancient & Andean Languages
 
-From input tokenization to inference-time KV-cache compression, we evaluate where standard NLP and LLM pipelines break on agglutinative and low-resource languages such as Quechua:
+From input tokenization and multimodal script fusion to inference-time KV-cache compression, we evaluate where standard NLP and LLM pipelines break on agglutinative, low-resource, and historical languages such as Southern Quechua and Earlier Egyptian:
 
 | Repository | Language / Focus | Key Highlight / Artifact |
 |---|---|---|
 | [**QuechuaTok**](https://github.com/Disentangle-Lab/QuechuaTok) | Southern Quechua morphological tokenization benchmark (BPE, Unigram LM, WordPiece vs. rule-based **PRPE**) | `PRPE MorphAcc: 83.33%`, pip-installable zero-training segmenter (`pip install "git+https://github.com/Disentangle-Lab/QuechuaTok.git"`) · [arXiv:2606.23943](https://arxiv.org/abs/2606.23943) |
+| [**HieroTok**](https://github.com/Disentangle-Lab/HieroTok) | Earlier Egyptian morphological & multimodal hieroglyphic tokenization benchmark (TLA v18-premium; `UPOS` & Earlier Egyptian → German MT across `10` seeds) | Shows intrinsic boundary F1 (`PRPE+roots: 0.894`) does not predict downstream POS/MT due to OOV stem coverage (`ρ = -0.75, p = 0.002`); proves determinative double dissociation (`-8.29 pp` OOV on final-sign drop); multimodal `translit + glyphs` wins `10/10` seeds (`+1.14 pp` / `+7.10 pp` OOV POS, `+1.77 chrF` / `+1.72 BLEU` MT, `p_Wilcoxon-Holm ≤ 0.0098`) + pip-installable `hierotok` package |
 | [**kv-cache-low-resources**](https://github.com/Disentangle-Lab/kv-cache-low-resources) | Cross-lingual calibration bias in low-rank KV-cache compression (`en`, `es`, `fi`, Ayacucho Quechua `qu`) on Qwen3-1.7B | Values (`V`) carry severe cross-lingual penalties (`+75.1%` PPL on Quechua FLORES-200) while Keys (`K`) are nearly language-agnostic once the position-0 attention sink is explicitly protected |
 
 ---
@@ -49,7 +50,7 @@ From input tokenization to inference-time KV-cache compression, we evaluate wher
 - **Within-specimen paired controls:** Every specimen acts as its own control via within-khipu permutations, circular shifts, and fixed-effects models with khipu-clustered standard errors.
 - **Forensic data hygiene:** Relational integrity, orphan foreign keys, physical cord breakage (`TERMINATION`), and cataloger coverage (`CREATED_BY`) are audited and reported explicitly before hypothesis testing.
 - **Pre-registration & transparent nulls:** Null results (such as survivorship-bias reversals, fixed binary `R/V ↔ S/Z` non-universality, and pre-registered colonial alignment tests) are published with the same rigor as positive findings.
-- **Full reproducibility:** Open code (**MIT**), automated CI checks, and public primary datasets ([OKR v2.1.0](https://doi.org/10.5281/zenodo.18025748), KFG, and *Textos Andinos*).
+- **Full reproducibility:** Open code (**MIT**), automated CI checks, and public primary datasets ([OKR v2.1.0](https://doi.org/10.5281/zenodo.18025748), KFG, *Textos Andinos*, and [TLA Earlier Egyptian v18-premium](https://huggingface.co/datasets/thesaurus-linguae-aegyptiae/tla-Earlier_Egyptian_original-v18-premium)).
 
 ---
 
