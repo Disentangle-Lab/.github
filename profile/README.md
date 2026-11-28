@@ -4,6 +4,7 @@
 [![arXiv:2606.23943](https://img.shields.io/badge/arXiv-2606.23943%20(QuechuaTok)-b31b1b.svg)](https://arxiv.org/abs/2606.23943)
 [![Interactive Explorer](https://img.shields.io/badge/Khipu%20Explorer-Live%20GitHub%20Pages-0F766E.svg)](https://disentangle-lab.github.io/khipu-structural-graphs/)
 [![Data: OKR v2.1.0](https://img.shields.io/badge/Data-OKR%20v2.1.0-1D4ED8.svg)](https://doi.org/10.5281/zenodo.18025748)
+[![DOI: HieroTok](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24618798%20(HieroTok)-1D4ED8.svg)](https://doi.org/10.5281/zenodo.24618798)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](https://github.com/Disentangle-Lab)
 
 **Computational research in structural graphs, statistical grammar, low-resource languages, and ancient recording systems.**  
