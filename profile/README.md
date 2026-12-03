@@ -3,7 +3,7 @@
 [![arXiv:2607.00185](https://img.shields.io/badge/arXiv-2607.00185%20(Khipu)-b31b1b.svg)](https://arxiv.org/abs/2607.00185)
 [![arXiv:2606.23943](https://img.shields.io/badge/arXiv-2606.23943%20(QuechuaTok)-b31b1b.svg)](https://arxiv.org/abs/2606.23943)
 [![Interactive Explorer](https://img.shields.io/badge/Khipu%20Explorer-Live%20GitHub%20Pages-0F766E.svg)](https://disentangle-lab.github.io/khipu-structural-graphs/)
-[![Zenodo: 8 Software DOIs](https://img.shields.io/badge/Zenodo-8%20Archived%20DOIs-1D4ED8.svg)](#the-andean-khipu-research-program)
+[![Zenodo: 10 Software DOIs](https://img.shields.io/badge/Zenodo-10%20Archived%20DOIs-1D4ED8.svg)](#the-andean-khipu-research-program)
 [![Data: OKR v2.1.0](https://img.shields.io/badge/Data-OKR%20v2.1.0-2563EB.svg)](https://doi.org/10.5281/zenodo.18025748)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](https://github.com/Disentangle-Lab)
 
@@ -30,10 +30,12 @@ Rather than relying on uncalibrated corpus aggregations, the five repositories b
 
 ## Low-Resource, Ancient & Andean Languages
 
-From input tokenization and multimodal script fusion to inference-time KV-cache compression, we evaluate where standard NLP and LLM pipelines break on agglutinative, low-resource, and historical languages such as Southern Quechua and Earlier Egyptian:
+From input tokenization and multimodal script fusion to historical diplomatic digitization, CLDF standardization, and inference-time KV-cache compression, we build open resources and evaluate where standard NLP and LLM pipelines break on agglutinative, extinct, low-resource, and historical languages such as Southern Quechua, Puquina, Mochica (Muchik), and Earlier Egyptian:
 
 | Repository | Language / Focus | Key Highlight / Artifact |
 |---|---|---|
+| [**mochica-nlp-legacy**](https://github.com/Disentangle-Lab/mochica-nlp-legacy) | Mochica / Muchik (`omc` / `moch1259`) multi-source orthography normalizer, CLDF + SQLite lexicon, Leipzig IGT, Puquina ↔ Mochica parallel bridge & persistent KV-Caching engine | `468` historical attestations resolved into `403` canonical lexemes (`344` concepts), `187` Leipzig IGT examples from Eloranta-Barrera (2020) (`135` exact 1:1 aligned), 5-language Andean parallel bridge, deterministic `12.2K`-token KV-cache prefix · [Hugging Face](https://huggingface.co/datasets/makitty/mochica-nlp-legacy) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24770362) |
+| [**puquina-nlp-legacy**](https://github.com/Disentangle-Lab/puquina-nlp-legacy) | Puquina (`puq`) 1607 diplomatic VLM digitization (Oré 1607, BNP), Leipzig IGT corpus, 334-root lexicon & persistent KV-Caching grammar engine | `318` lexicon-audited 300 DPI blocks (`57` Puquina pages), `90` Leipzig IGT records, `334` roots (Emlen et al. 2023), zero-leakage liturgical splits & `100%` KV-cache hit (`26.2K` tokens, `2.2×` speedup) · [Hugging Face](https://huggingface.co/datasets/makitty/puquina-nlp-legacy) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24769368) |
 | [**QuechuaTok**](https://github.com/Disentangle-Lab/QuechuaTok) | Southern Quechua morphological tokenization benchmark (BPE, Unigram LM, WordPiece vs. rule-based **PRPE**) | `PRPE MorphAcc: 83.33%`, pip-installable zero-training segmenter (`pip install "git+https://github.com/Disentangle-Lab/QuechuaTok.git"`) · [arXiv:2606.23943](https://arxiv.org/abs/2606.23943) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24619087) |
 | [**HieroTok**](https://github.com/Disentangle-Lab/HieroTok) | Earlier Egyptian morphological & multimodal hieroglyphic tokenization benchmark (TLA v18-premium; `UPOS` & Earlier Egyptian → German MT, `10` seeds) | Intrinsic boundary F1 (`PRPE+roots: 0.894`) does not predict downstream POS/MT due to OOV stem coverage (`ρ = -0.75, p = 0.002`); determinative double dissociation (`-8.29 pp` OOV on final-sign drop); multimodal `translit + glyphs` wins `10/10` seeds (`+1.14 pp` / `+7.10 pp` OOV POS, `+1.77 chrF` / `+1.72 BLEU` MT, Holm-Wilcoxon `p ≤ 0.0098`), CI & pip-installable `hierotok` package · [Zenodo DOI](https://doi.org/10.5281/zenodo.24618798) |
 | [**kv-cache-low-resources**](https://github.com/Disentangle-Lab/kv-cache-low-resources) | Cross-lingual calibration bias in low-rank KV-cache compression (`en`, `es`, `fi`, Ayacucho Quechua `qu`) on Qwen3-1.7B | Values (`V`) carry severe cross-lingual penalties (`+75.1%` PPL on Quechua FLORES-200) while Keys (`K`) are nearly language-agnostic once the position-0 attention sink is explicitly protected · [Zenodo DOI](https://doi.org/10.5281/zenodo.24619734) |
@@ -51,7 +53,7 @@ From input tokenization and multimodal script fusion to inference-time KV-cache 
 - **Within-specimen paired controls:** Every specimen acts as its own control via within-khipu permutations, circular shifts, and fixed-effects models with khipu-clustered standard errors.
 - **Forensic data hygiene:** Relational integrity, orphan foreign keys, physical cord breakage (`TERMINATION`), and cataloger coverage (`CREATED_BY`) are audited and reported explicitly before hypothesis testing.
 - **Pre-registration & transparent nulls:** Null results (such as survivorship-bias reversals, fixed binary `R/V ↔ S/Z` non-universality, and pre-registered colonial alignment tests) are published with the same rigor as positive findings.
-- **Full reproducibility:** Open code (**MIT**), permanent **Zenodo DOIs** across all 8 core repositories, automated CI checks, and public primary datasets ([OKR v2.1.0](https://doi.org/10.5281/zenodo.18025748), KFG, *Textos Andinos*, and [TLA Earlier Egyptian v18-premium](https://huggingface.co/datasets/thesaurus-linguae-aegyptiae/tla-Earlier_Egyptian_original-v18-premium)).
+- **Full reproducibility:** Open code (**MIT** / **CC BY-SA 4.0**), permanent **Zenodo DOIs** across all 10 core repositories, automated CI checks, and public primary datasets ([OKR v2.1.0](https://doi.org/10.5281/zenodo.18025748), KFG, *Textos Andinos*, [Puquina](https://huggingface.co/datasets/makitty/puquina-nlp-legacy), [Mochica](https://huggingface.co/datasets/makitty/mochica-nlp-legacy), and [TLA Earlier Egyptian v18-premium](https://huggingface.co/datasets/thesaurus-linguae-aegyptiae/tla-Earlier_Egyptian_original-v18-premium)).
 
 ---
 
