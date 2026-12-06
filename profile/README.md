@@ -5,7 +5,7 @@
 [![Interactive Explorer](https://img.shields.io/badge/Khipu%20Explorer-Live%20GitHub%20Pages-0F766E.svg)](https://disentangle-lab.github.io/khipu-structural-graphs/)
 [![Zenodo: 10 Software DOIs](https://img.shields.io/badge/Zenodo-10%20Archived%20DOIs-1D4ED8.svg)](#the-andean-khipu-research-program)
 [![Data: OKR v2.1.0](https://img.shields.io/badge/Data-OKR%20v2.1.0-2563EB.svg)](https://doi.org/10.5281/zenodo.18025748)
-[![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](https://github.com/Disentangle-Lab)
+[![License: Apache-2.0 / MIT](https://img.shields.io/badge/License-Apache_2.0_%2F_MIT-475569.svg)](https://github.com/Disentangle-Lab)
 
 **Computational research in structural graphs, statistical grammar, low-resource languages, and ancient recording systems.**  
 *Founded and led by **Maria Contreras**.*
@@ -54,7 +54,7 @@ From input tokenization and multimodal script fusion to historical diplomatic di
 - **Within-specimen paired controls:** Every specimen acts as its own control via within-khipu permutations, circular shifts, and fixed-effects models with khipu-clustered standard errors.
 - **Forensic data hygiene:** Relational integrity, orphan foreign keys, physical cord breakage (`TERMINATION`), and cataloger coverage (`CREATED_BY`) are audited and reported explicitly before hypothesis testing.
 - **Pre-registration & transparent nulls:** Null results (such as survivorship-bias reversals, fixed binary `R/V ↔ S/Z` non-universality, and pre-registered colonial alignment tests) are published with the same rigor as positive findings.
-- **Full reproducibility:** Open code (**MIT** / **CC BY-SA 4.0** / **CC BY 4.0**), permanent **Zenodo DOIs** across core repositories, automated CI checks, and public primary datasets ([OKR v2.1.0](https://doi.org/10.5281/zenodo.18025748), KFG, *Textos Andinos*, [Puquina](https://huggingface.co/datasets/makitty/puquina-nlp-legacy), [Mochica](https://huggingface.co/datasets/makitty/mochica-nlp-legacy), [Cholón](https://huggingface.co/datasets/makitty/cholon-nlp-legacy), and [TLA Earlier Egyptian v18-premium](https://huggingface.co/datasets/thesaurus-linguae-aegyptiae/tla-Earlier_Egyptian_original-v18-premium)).
+- **Full reproducibility:** Open code (**Apache-2.0** / **MIT** / **CC BY-SA 4.0** / **CC BY 4.0**), permanent **Zenodo DOIs** across core repositories, automated CI checks, and public primary datasets ([OKR v2.1.0](https://doi.org/10.5281/zenodo.18025748), KFG, *Textos Andinos*, [Puquina](https://huggingface.co/datasets/makitty/puquina-nlp-legacy), [Mochica](https://huggingface.co/datasets/makitty/mochica-nlp-legacy), [Cholón](https://huggingface.co/datasets/makitty/cholon-nlp-legacy), and [TLA Earlier Egyptian v18-premium](https://huggingface.co/datasets/thesaurus-linguae-aegyptiae/tla-Earlier_Egyptian_original-v18-premium)).
 
 ---
 
